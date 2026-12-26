@@ -1,0 +1,14 @@
+{
+  "note": "Fictional clinic FAQ. The Sunday/home-visit claim is deliberately unsupported.",
+  "answer": "Teeth cleaning costs Rs 3,000 and takes 45 minutes [S1]. The clinic is open Monday to Saturday [S2]. We also offer free home visits every Sunday [S2].",
+  "sources": [
+    {
+      "id": "S1",
+      "text": "Teeth cleaning costs Rs 3,000 and takes 45 minutes. A check-up costs Rs 1,500."
+    },
+    {
+      "id": "S2",
+      "text": "The clinic is open Monday to Saturday, 10am to 8pm. Closed on Sundays."
+    }
+  ]
+}

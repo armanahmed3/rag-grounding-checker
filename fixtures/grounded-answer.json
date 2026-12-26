@@ -1,0 +1,13 @@
+{
+  "answer": "Teeth cleaning costs Rs 3,000 [S1]. The clinic is open Monday to Saturday [S2].",
+  "sources": [
+    {
+      "id": "S1",
+      "text": "Teeth cleaning costs Rs 3,000 and takes 45 minutes."
+    },
+    {
+      "id": "S2",
+      "text": "The clinic is open Monday to Saturday, 10am to 8pm."
+    }
+  ]
+}
